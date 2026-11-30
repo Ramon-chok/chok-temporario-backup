@@ -720,3 +720,30 @@ body {
 .saas-filter-listbox-option-active {
   background: linear-gradient(90deg, rgba(180, 128, 255, 0.2) 0%, rgba(96, 165, 250, 0.14) 100%);
 }
+
+/* Faixa fixa "novo sistema" (AvisoNovoSistema): reserva espaço no topo
+   para que header, sidebar e conteúdo não fiquem escondidos atrás dela. */
+:root {
+  --aviso-novo-sistema-h: 44px;
+}
+
+.aviso-novo-sistema {
+  height: var(--aviso-novo-sistema-h);
+}
+
+body {
+  padding-top: var(--aviso-novo-sistema-h);
+}
+
+.app-main-header {
+  top: var(--aviso-novo-sistema-h);
+}
+
+.saas-sidebar {
+  top: var(--aviso-novo-sistema-h);
+  height: calc(100vh - var(--aviso-novo-sistema-h));
+}
+
+.min-h-screen {
+  min-height: calc(100vh - var(--aviso-novo-sistema-h));
+}

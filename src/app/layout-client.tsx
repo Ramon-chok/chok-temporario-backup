@@ -12,6 +12,7 @@ import { SidebarProvider } from "@/contexts/SidebarContext";
 import FloatingButtons from '@/components/FloatingButtons'
 import ModalNota from '@/components/ModalNota'
 import ModalCalculadora from '@/components/ModalCalculadora'
+import AvisoNovoSistema from '@/components/AvisoNovoSistema'
 import { useCriarNota } from '@/hooks/useNotas'
 
 export function RootLayoutClient({
@@ -40,6 +41,7 @@ export function RootLayoutClient({
       <ThemeProvider>
         <SidebarProvider>
           {children}
+          <AvisoNovoSistema />
           <Toaster position="top-right" />
           
           {/* FABs e Modais Globais */}
